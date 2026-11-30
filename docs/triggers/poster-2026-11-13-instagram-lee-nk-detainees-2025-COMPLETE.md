@@ -35,3 +35,6 @@
 ## 검증
 - `npm run validate:content` R=0, 424건 통과, 이 id 경고 0, 전체 경고 22(직전과 같음).
 - 실명: 이재명(대통령)·위성락(국가안보실장)·윤석열(전 대통령) 모두 공인. 비공인(억류자·질문 기자·게시자) 실명 없음.
+
+## 업로더 34 수정 (2026-12-01, 리뷰 82·83 반영)
+- 리뷰 82 P3-9(배포된 id라 id 유지): en imageCaption 202자 → 139자, imageAlt 'raising his hands' → 'raising a hand as Lee speaks'. translatedAt 2026-12-01.

@@ -2,11 +2,11 @@
 id: 2026-11-13-instagram-lee-nk-detainees-2025
 title: "\"This is the first I've heard of it\" — a reel resurfaces President Lee Jae-myung's answer on South Koreans held in North Korea at a December 2025 foreign press conference; his office said the next day six were detained"
 description: "An Instagram reel resurfaces a Dec. 3, 2025 press conference; Lee said he had not heard of the detainees, and his office reportedly said six are held."
-imageAlt: "President Lee Jae-myung raising his hands as he speaks at a podium bearing the presidential emblem, in front of a purple backdrop reading 'Foreign press conference 2025. 12. 3.'"
-imageCaption: "President Lee Jae-myung speaking at the foreign press conference \"A Renewed Democracy: One Year On\" at Cheong Wa Dae's Yeongbingwan guesthouse on Dec. 3, 2025 (per the original article's photo caption)."
+imageAlt: "President Lee Jae-myung raising a hand as Lee speaks at a podium bearing the presidential emblem, in front of a purple backdrop reading 'Foreign press conference 2025. 12. 3.'"
+imageCaption: "President Lee Jae-myung speaking at a foreign press conference at Cheong Wa Dae on Dec. 3, 2025 (per the original article's photo caption)."
 speakerAffiliation: "President"
 attribution: "Instagram @chanhyeokgim"
-translatedAt: 2026-11-15
+translatedAt: 2026-12-01
 ---
 
 This post is based on the original caption and the reel (about 157 seconds; we checked the on-screen captions at one-second intervals). The original was posted on Nov. 13, 2026, but the scenes it covers are from the **Dec. 3, 2025** foreign press conference "A Renewed Democracy: One Year On" at Cheong Wa Dae's Yeongbingwan guesthouse. We did not use the poster's on-camera segments or added captions over the original footage such as "(flustered interpreter)" and "(continued silence)," since they are the poster's interpretation.

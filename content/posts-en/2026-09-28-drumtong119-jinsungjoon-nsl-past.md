@@ -3,7 +3,7 @@ id: 2026-09-28-drumtong119-jinsungjoon-nsl-past
 title: "Defense Committee chair Jin Sung-joon's 'intent' remark on the mine revives his National Security Act conviction over 1989 activities — founded a 'Righteous Army Association' during military service, 6 years at trial, 3 on appeal"
 description: "Instagram @drumtong119 revisits Jin Sung-joon's 1989 National Security Act violation, cited by Chosun Ilbo, after his 'intent' remark on the DMZ mine."
 attribution: "Instagram @drumtong119 (드럼통119)"
-translatedAt: 2026-11-08
+translatedAt: 2026-12-01
 ---
 
 This post is based on the original caption. It is a multi-slide post of which only the first slide was reviewed. A [Threads post by @sangwoosang84](https://www.threads.com/@sangwoosang84/post/Dd3UzB4GDTP) covering the same court-ruling content, and an [Instagram card by @rekor.rgt](https://www.instagram.com/p/Dd58eSzgbM5/) (Sept. 30) on the same record, are noted here instead of in separate posts. The REKOR card says Jin enlisted in 1989, served as a rifleman, formed the "Righteous Army Association" and received a prison sentence from a court-martial. Chair Jin's own radio remarks are covered in the [post on his "intent" remark](/post/2026-09-29-finf-jinsungjoon-mine-intent).
@@ -25,7 +25,11 @@ This post is based on the original caption. It is a multi-slide post of which on
 
 - The U.S. visa application of Jin Sung-joon, chair of the National Assembly's National Defense Committee, was rejected on Oct. 28, according to reports. Jin reportedly expressed strong regret, calling it an obstruction of "the official legislative activity of the National Assembly, which represents the people of the Republic of Korea."
 - Jin received a U.S. visa on Oct. 31, three days after the rejection, and the delegation led by the committee chair decided to go ahead with its Nov. 1-5 visit to the U.S. Indo-Pacific Command, it was reported. Kyunghyang Shinmun reported that the reason for the rejection was not clearly known, though some analysts suggested the 1991 National Security Act conviction (three years in prison, three years' suspension of qualifications) may have played a role.
+- (Added Nov. 22) An [Instagram reel by @got_dem_catch](https://www.instagram.com/reel/DfEk_tVT8oL/) (Oct. 29, posted before the visa was issued) on the same visa issue is also noted here. We checked only its caption and cover, not the video itself (about 15 seconds). It pointed out that Jin and Rep. Jung Chung-rae (정청래), the lawmakers named in reports over visa problems, are both Democratic Party members, while noting that Jin's visa denial and Jung's review delay should be distinguished and that it had not been shown the U.S. restricted visas because of party affiliation.
+- Jung was assigned to the Foreign Affairs and Unification Committee's North America audit team but was the only member whose U.S. visa was held, and he switched to the Europe team in October, according to reports. Jung said he did not know the reason and expressed regret; he was also reportedly denied a U.S. visa in 2013 (Kyunghyang Shinmun).
+- On Oct. 28, the defense chiefs of South Korea and the U.S. agreed to hold the 58th Security Consultative Meeting (SCM), which had been expected by year-end, early next year instead; reports said it was the first time since 1998, 28 years earlier, that the SCM slipped into the following year (iNews24).
 
 ## What we left out of the summary
 
 - The assessment that "his thinking from that time doesn't seem to have changed" is the poster's own inference; we found no reported evidence showing Chair Jin's current thinking.
+- **"Why are all the lawmakers with U.S. visa problems Democrats?"**: This is the headline of the @got_dem_catch reel. As the post itself acknowledged, there is no evidence that visas were restricted because of party affiliation.
