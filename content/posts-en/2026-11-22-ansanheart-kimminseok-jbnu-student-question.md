@@ -2,6 +2,8 @@
 id: 2026-11-22-ansanheart-kimminseok-jbnu-student-question
 title: "\"A college student who hit back with facts\" reel — a Q&A scene from PM Kim Min-seok's Jan. 19, 2026 briefing at Jeonbuk National University; the question's 'state-funded Rodong Sinmun' claim was denied by the PM and rated 'false' by a fact-check"
 description: "Instagram @ansanheart revisits a student's question to PM Kim Min-seok in January; Kim denied the state-funded Rodong Sinmun claim, rated false by a fact-check."
+imageAlt: "A person in a suit giving a lecture, holding a remote in one hand and raising the other, in front of a screen showing months"
+imageCaption: "Prime Minister Kim Min-seok giving a special lecture at a policy briefing at Jeonbuk National University, Jan. 19, 2026 (per the photo caption)."
 attribution: "Instagram @ansanheart"
 translatedAt: 2026-11-23
 ---

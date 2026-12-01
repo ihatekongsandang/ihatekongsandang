@@ -10,6 +10,16 @@ speaker:
   name: 김민석
   affiliation: 국무총리
 useSourceImage: false
+image:
+  kind: news
+  src: https://ojsfile.ohmynews.com/BIG_IMG_FILE/2026/0120/IE003573012_BIG.jpg
+  alt: "날짜가 적힌 화면 앞에서 한 손에 리모컨을 들고 다른 손을 들어 강연하는 정장 차림의 인물"
+  caption: "2026년 1월 19일 전북대 JBNU컨벤션센터, 김민석 국무총리가 K-국정설명회에서 특별강연을 하는 모습(원 기사 사진 설명 기준)."
+  creditName: 연합뉴스
+  creditNameEn: Yonhap News Agency
+  sourcePageUrl: https://www.ohmynews.com/NWS_Web/OhmyFact/at_pg.aspx?CNTN_CD=A0003200364
+  retrievedAt: 2026-12-02
+  faceNote: 국무총리 — K-국정설명회 특별강연(공식 일정) — 원 기사 사진 설명
 og:
   siteName: Instagram
 sources:
