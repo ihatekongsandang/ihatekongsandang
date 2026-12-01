@@ -52,3 +52,23 @@
 ## 남은 일(커밋 알림 뒤)
 - P3-1 pointofissue faceNote: "심판정 배석 직원 3명(3/4 측면) — (나) 3b 공무 수행 중 배석자"
 - P3-3 업로더 35 트리거: 사유 문구 정정(#3·#4·#5·#9·#11·#15·#16·#19·#20·#21)과 ansanheart 행 갱신
+
+## 35-1 추가 (커밋 1856f2f 알림 뒤, 2026-12-02)
+- **P3-1** `content/posts/2026-11-27-pointofissue-foreigner-political-activity-unconformity.md`
+  - faceNote의 "원경 인물 3명(뒷모습·옆모습·흐림 — 정면 없음)"을 "심판정 배석 직원 3명(3/4 측면) — (나) 3b 공무 수행 중 배석자"로 바꿨다.
+  - 이미지 메타데이터만 바뀌어 updatedAt은 그대로 두었다. 영어본에는 faceNote가 없어 바꾸지 않았다.
+- **P3-3** `docs/triggers/uploader-35-november-posts-image-search-COMPLETE.md` 사유 문구를 리뷰 86 §2 그대로 정정했다. 표의 # 번호는 업로더 표 기준이고, 리뷰 번호를 괄호로 적는다.
+  - #3 happenbosu(R3): 뉴데일리 사진 설명은 "ⓒ뉴데일리DB"뿐이라 날짜가 없다.
+  - #4 wikipost marine(R4): 600×397로 짧은 변이 400px 미만이다.
+  - #5 daejinyeon(R5): 데일리안은 사진 설명이 있다. 조선일보는 짧은 변 315px이다.
+  - #9 3gnrright(R9): 매일신문은 짧은 변 339px이다. 주간경향·데일리안은 사진 설명이 있다.
+  - #12 cho-kuk(R11): 주간경향은 사진 설명이 있다. 개인 출장 귀국 장면이라 공적 활동이 아니다.
+  - #17 drivingolddaddy(R15): 주간경향은 사진 설명이 있다. 제목과 합쳐 읽히는 결합 위험 때문에 불가다.
+  - #18 facteye(R16): 조세일보에 '11/12 다른 일정'을 추가했다.
+  - #23 nospin(R19): JIBS는 og가 있으나 다른 일정 사진이다. A-2 사유는 본문이 법무부를 적지만 SNS 주장 게시물이라 15줄 제외 대상이다.
+  - #24 ahncheolsoo(R20): FN에 YONHAP 워터마크를 추가했다.
+  - #25 wikipost visa(R21): JIBS는 og가 있으나 다른 일정 사진이다. 헤럴드 둘째 og(수송기, 다른 일정)를 추가했다.
+  - #20 ansanheart 행은 B(35-1)로 갱신했다.
+  - 결론(비움)은 모두 그대로다. 요약줄 집계는 커밋된 기록이라 이 절의 "이미지 6건·비움 20건"으로 갈음한다.
+- **검증**: validate·grep 결과는 아래 줄
+  - `npm run validate:content` R=0, 경고 22(새 경고 0) · 바뀐 파일 3개 grep 0건(종료 코드 1)

@@ -16,7 +16,7 @@ image:
   creditNameEn: Yonhap News Agency
   sourcePageUrl: https://www.lawtimes.co.kr/news/articleView.html?idxno=230164
   retrievedAt: 2026-12-02
-  faceNote: 헌법재판소장·헌법재판관 — 위헌제청·헌법소원 선고 — 원 기사 사진 설명; 원경 인물 3명(뒷모습·옆모습·흐림 — 정면 없음)
+  faceNote: 헌법재판소장·헌법재판관 — 위헌제청·헌법소원 선고 — 원 기사 사진 설명; 심판정 배석 직원 3명(3/4 측면) — (나) 3b 공무 수행 중 배석자
 og:
   siteName: Instagram
 sources:
