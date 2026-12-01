@@ -2,6 +2,8 @@
 id: 2026-11-27-pointofissue-foreigner-political-activity-unconformity
 title: "\"Political activity allowed for Chinese\" reel — the Constitutional Court did rule a blanket ban on foreigners' political activity incompatible with the Constitution, but the ruling is not about Chinese nationals, the provision stays in force until Dec. 31, 2028, and bans on campaigning and party membership remain"
 description: "Instagram @point_of_issue frames a court ruling on foreigners' political activity as for Chinese; it covers all foreigners, with a 2028 year-end deadline."
+imageAlt: "Five justices in robes seated at the bench of the Constitutional Court's courtroom, with staff seated at desks in front"
+imageCaption: "Constitutional Court Chief Justice Kim Sang-hwan and justices seated for rulings in Seoul, Nov. 26, 2026 (per the photo caption)."
 attribution: "Instagram @point_of_issue"
 translatedAt: 2026-11-28
 ---

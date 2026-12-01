@@ -2,6 +2,8 @@
 id: 2026-11-21-instagram-nsl-repeal-bill-petition
 title: "National Assembly petition opposing the bill to repeal the National Security Act (Rep. Min Hyung-bae and 30 others) — Open until Nov. 25; records show the bill was taken up by the Legislation and Judiciary Committee on Nov. 18 and sent to a subcommittee"
 description: "An Instagram post urges people to sign a petition against the National Security Act repeal bill, which records show was sent to a subcommittee on Nov. 18."
+imageAlt: "A person in the chair's seat holding a gavel in the National Assembly Legislation and Judiciary Committee room, with attendees and press in the seats behind"
+imageCaption: "Legislation and Judiciary Committee Chair Seo Young-kyo striking the gavel at a full meeting, Nov. 18, 2026 (per the photo caption)."
 attribution: "Instagram @jinkyeong_kim77"
 translatedAt: 2026-11-26
 ---

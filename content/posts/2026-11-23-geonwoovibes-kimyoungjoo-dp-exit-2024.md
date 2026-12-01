@@ -10,6 +10,16 @@ speaker:
   name: 김영주
   affiliation: 당시 국회부의장(더불어민주당)
 useSourceImage: false
+image:
+  kind: news
+  src: https://img.seoul.co.kr/img/upload/2024/02/19/SSC_20240219202658.jpg
+  alt: "국회 상징이 그려진 파란 배경 앞 연단 옆에서 손을 들어 말하는 짧은 머리의 인물"
+  caption: "2024년 2월 19일 국회 소통관, 김영주 당시 국회부의장이 민주당 탈당 기자회견을 마치고 취재진 질문에 답하는 모습(원 기사 사진 설명 기준)."
+  creditName: 뉴스1
+  creditNameEn: News1
+  sourcePageUrl: https://m.seoul.co.kr/news/2024/02/19/20240219500216
+  retrievedAt: 2026-12-02
+  faceNote: 국회부의장 — 탈당 기자회견(국회 소통관) — 원 기사 사진 설명
 og:
   siteName: Instagram
 sources:

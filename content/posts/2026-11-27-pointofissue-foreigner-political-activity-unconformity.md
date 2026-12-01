@@ -7,6 +7,16 @@ sourceType: url
 sourceUrl: https://www.instagram.com/reel/DgOkYXKpN8_/
 attribution: 인스타그램 @point_of_issue
 useSourceImage: false
+image:
+  kind: news
+  src: https://cdn.lawtimes.co.kr/news/photo/202611/230164_131498_3157.jpg
+  alt: "헌법재판소 심판정 재판관석에 법복 차림의 재판관 다섯 명이 앉아 있고, 앞줄 책상에 직원들이 앉아 있는 모습"
+  caption: "2026년 11월 26일 서울 재동 헌법재판소 심판정, 김상환 헌법재판소장과 헌법재판관들이 위헌제청·헌법소원 선고를 위해 자리한 모습(원 기사 사진 설명 기준)."
+  creditName: 연합뉴스
+  creditNameEn: Yonhap News Agency
+  sourcePageUrl: https://www.lawtimes.co.kr/news/articleView.html?idxno=230164
+  retrievedAt: 2026-12-02
+  faceNote: 헌법재판소장·헌법재판관 — 위헌제청·헌법소원 선고 — 원 기사 사진 설명; 원경 인물 3명(뒷모습·옆모습·흐림 — 정면 없음)
 og:
   siteName: Instagram
 sources:

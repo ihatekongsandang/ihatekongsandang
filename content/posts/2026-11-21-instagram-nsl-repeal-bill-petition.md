@@ -8,6 +8,16 @@ sourceType: url
 sourceUrl: https://www.instagram.com/p/DgAFzFCNibX/
 attribution: 인스타그램 @jinkyeong_kim77
 useSourceImage: false
+image:
+  kind: news
+  src: https://menu.sidae.com/moneyweek/thumb/2026/11/24/00/2026112413113720855_3.jpg
+  alt: "국회 법제사법위원회 회의장에서 위원장석에 앉아 의사봉을 든 인물과 뒤쪽 좌석의 참석자·취재진"
+  caption: "2026년 11월 18일 국회 법제사법위원회 전체회의, 서영교 법제사법위원장이 의사봉을 두드리는 모습(원 기사 사진 설명 기준)."
+  creditName: 뉴시스
+  creditNameEn: Newsis
+  sourcePageUrl: https://www.sidae.com/article/2026112413113720855
+  retrievedAt: 2026-12-02
+  faceNote: 국회 법제사법위원장(국회의원) — 법사위 전체회의 진행 — 원 기사 사진 설명; 원경 인물 10명 이상(얼굴 최대 약 46 px / 짧은 변 1067 px)
 og:
   siteName: Instagram
 sources:

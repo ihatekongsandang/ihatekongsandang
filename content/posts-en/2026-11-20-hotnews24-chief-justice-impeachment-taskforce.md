@@ -2,6 +2,8 @@
 id: 2026-11-20-hotnews24-chief-justice-impeachment-taskforce
 title: "Democrats launch a task force and adopt a party line to impeach Chief Justice Cho Hee-dae — A day after the court sent Han Duck-soo's case back; PPP calls it \"madness,\" judges warn of pressure on trials"
 description: "An Instagram reel reports the Democrats' task force to impeach Chief Justice Cho Hee-dae; the party adopted it as its line on Nov. 20 as the PPP objected."
+imageAlt: "The Supreme Court building and nearby court-complex buildings seen from across the road"
+imageCaption: "Archive photo: Supreme Court building (2020) — not taken at the time of this event."
 attribution: "Instagram @hotnews24_today"
 translatedAt: 2026-11-21
 ---

@@ -2,6 +2,8 @@
 id: 2026-11-16-instagram-martial-law-commanders-testimony
 title: "\"Even the soldiers turned\"? — The courtroom scenes in the reel are testimony and final statements from Dec. 2025 to July 2026; the trial court found ex-Capital Defense commander Lee Jin-woo relayed a \"drag them out\" order and gave him 15 years"
 description: "An Instagram reel strings together martial-law commanders' past court statements; a trial court found Lee Jin-woo relayed the \"drag them out\" order."
+imageAlt: "An aerial view of the front of the Seoul Court Complex and its forecourt"
+imageCaption: "Archive photo: Seoul Court Complex (2020) — not taken at the time of this event. The photo does not indicate the outcome of the trial."
 attribution: "Instagram @chanhyeokgim"
 translatedAt: 2026-11-21
 ---

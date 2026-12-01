@@ -2,6 +2,8 @@
 id: 2026-11-23-geonwoovibes-kimyoungjoo-dp-exit-2024
 title: "\"A shocking message and leaving the Democratic Party\" reel — then-Deputy Speaker Kim Young-joo's press conference announcing the exit took place on Feb. 19, 2024, after a 'bottom 20%' rating; Kim called the party 'Lee Jae-myung's private party' and joined the People Power Party in March, according to reports"
 description: "Instagram @geonwoo.vibes labels Kim Young-joo's Democratic Party exit 'breaking news'; it happened on Feb. 19, 2024; Kim joined the PPP on March 4."
+imageAlt: "A person with short hair raising a hand while speaking beside a podium in front of a blue backdrop bearing the National Assembly emblem"
+imageCaption: "Then-Deputy Speaker Kim Young-joo answering reporters after announcing a Democratic Party exit, Feb. 19, 2024 (per the photo caption)."
 attribution: "Instagram @geonwoo.vibes"
 translatedAt: 2026-11-23
 ---
